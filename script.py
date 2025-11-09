@@ -7,7 +7,7 @@ conn = psycopg2.connect(
             port = "5432",
             dbname = "COMP 3005 Assignment 3 Question 1",
             user = "postgres",
-            password = "<REMOVED>")
+            password = "adam")
 
 db = conn.cursor()
 
